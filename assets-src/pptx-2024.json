@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "description": "Decoration-only 2024 PPTX assets; slide text excluded; no slide screenshots.",
+  "reference_slides": {
+    "cover": 1,
+    "section": 6,
+    "body": 7,
+    "end": 26
+  },
+  "renderer": {
+    "canvas": [
+      1920,
+      1080
+    ],
+    "dependencies": [
+      "python-pptx",
+      "Pillow"
+    ],
+    "notes": "OOXML images, alpha/crop, filled rectangles and header vector shapes; text remains native LaTeX. Minor source shadows omitted. Body example content is excluded."
+  },
+  "variants": {
+    "red": {
+      "source_file": "南京大学PPT模版【2024奋进版】-红 (1).pptx",
+      "source_sha256": "5495aceb189cda3e14d7c2a032a14ac6df114fb4c46e9c19d71ab2d55d87dffe",
+      "primary": "901F2A",
+      "soft": "D9C0B4",
+      "assets": [
+        {
+          "file": "shared-assets/pptx/2024/red/cover.jpg",
+          "sha256": "626d7ba0d9476f0be01d7221f2b80634717731521bb2008d3dd0f391d0e9d461",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/red/section.jpg",
+          "sha256": "d54184779b5c83ea1b5ea39b2a4ed922cc5a19afc76386e0bba6fd864dba2550",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/red/body.png",
+          "sha256": "4a7496c29702e1f70ea2f4356160cd2506e76b53c7e27ca730f53dff4a691a65",
+          "size": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/red/end.jpg",
+          "sha256": "5b1fe9646fe624d1421a95ff4aac12f7cee9c89170411f0632d9f33f3514bdbe",
+          "size": [
+            1600,
+            900
+          ]
+        }
+      ],
+      "source_parts": [
+        {
+          "path": "ppt/media/image1.jpeg",
+          "sha256": "ae17710b3db2b0ea7b3f13a3c90cb034e97970ce69da5a8820ecfd8bbe474861"
+        },
+        {
+          "path": "ppt/media/image10.png",
+          "sha256": "a3ee309f8a4eae9d831c9ad0a711677e0b2e9b8756a8e930f7513650c850bca8"
+        },
+        {
+          "path": "ppt/media/image11.png",
+          "sha256": "e9af97217540edd264fc828d4d5c04bff4b6012c8f9eebc66a9936d6e4d22e2f"
+        },
+        {
+          "path": "ppt/media/image12.jpeg",
+          "sha256": "991ba9c96736581aef3947d35d7e9799019925dd27ba2f8a29198a9e2caf5196"
+        },
+        {
+          "path": "ppt/media/image14.jpeg",
+          "sha256": "c99fcbd6993a75ac210e147e0fe367581a64b7cfede92452657991041ca0a34a"
+        },
+        {
+          "path": "ppt/media/image15.png",
+          "sha256": "01aa9d07987a4d599e8008d20a8b6ff96d6911e14f999948eae8d6c53ed37ab5"
+        },
+        {
+          "path": "ppt/media/image18.png",
+          "sha256": "cca6b38e63e72942e37032630c51d86c4da7781360e20f30e8243cf363d598e8"
+        },
+        {
+          "path": "ppt/media/image2.png",
+          "sha256": "0100498a4cbd896f321ff57d2a5814f60ec1dab39b0a452ce4b8d7eef26ebdd0"
+        },
+        {
+          "path": "ppt/media/image3.png",
+          "sha256": "b04f897b4337bea3fa8c4d535e10d9dbe757ef6288a2ac52dae64e7c3e2afd9f"
+        },
+        {
+          "path": "ppt/media/image4.png",
+          "sha256": "28f60f610a443a4241bc4f75cbd3e5b520a49b4ab19dd5fe7b4f97900586219d"
+        },
+        {
+          "path": "ppt/media/image9.png",
+          "sha256": "872294a466d9783ba277df627f2f068b41d4240888b74c0b8d9636b5d1b45de7"
+        },
+        {
+          "path": "ppt/slideLayouts/slideLayout2.xml",
+          "sha256": "73f9afa9289306d2a53ac461152c33bb0feb4da5ef64c215c239a93b579baa3a"
+        },
+        {
+          "path": "ppt/slides/slide1.xml",
+          "sha256": "548e9c0569557087215cef4c2da4c638ca3a1ebabb3ddd5c36df77b589cde32e"
+        },
+        {
+          "path": "ppt/slides/slide26.xml",
+          "sha256": "4e9931cc700a55b9b73864ce30e923e024ad6866b64cb2c218dd3ace70d946c0"
+        },
+        {
+          "path": "ppt/slides/slide6.xml",
+          "sha256": "32c075b1338e0b0828bd548824b92db0e2450505b57601f8f729e17b19a55702"
+        },
+        {
+          "path": "ppt/slides/slide7.xml",
+          "sha256": "d3b4787cd8b20a9afa05291abdc8ca2eb5ec2065d2c43a5507d4a39088471dbb"
+        },
+        {
+          "path": "ppt/theme/theme1.xml",
+          "sha256": "67543be818a68924e04db4cf2427187594818974d2dab90c018a7365efd24e02"
+        }
+      ]
+    },
+    "green": {
+      "source_file": "南京大学PPT模版【2024奋进版】-绿.pptx",
+      "source_sha256": "2661c76a7eb7d4d6e914468e7a77d91b97c53a77ba73d0a79ac2f80ecace9457",
+      "primary": "56796D",
+      "soft": "ABBB9A",
+      "assets": [
+        {
+          "file": "shared-assets/pptx/2024/green/cover.jpg",
+          "sha256": "0160747eeb4ea59989c762fd6e76e53d23b043112c2874d6f80b1bceb27b62ea",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/green/section.jpg",
+          "sha256": "d27ffbbc70c77bd5007b486c70955dd791c36d47ae594edea498b1def46460a1",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/green/body.png",
+          "sha256": "c827505302fbb77fbacf5d8ec679d540bc593172d0b3ff95d30b17896bd665ac",
+          "size": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/green/end.jpg",
+          "sha256": "5fd908657cd3a1f8928c7b1ecb5254e985c553dc5f776d0fef864b1e5ee756d6",
+          "size": [
+            1600,
+            900
+          ]
+        }
+      ],
+      "source_parts": [
+        {
+          "path": "ppt/media/image1.jpeg",
+          "sha256": "4596b48b3b48b2f23c5238900573c300f9c8644be3216503df8e195f40e0e787"
+        },
+        {
+          "path": "ppt/media/image10.png",
+          "sha256": "a3ee309f8a4eae9d831c9ad0a711677e0b2e9b8756a8e930f7513650c850bca8"
+        },
+        {
+          "path": "ppt/media/image11.png",
+          "sha256": "e9af97217540edd264fc828d4d5c04bff4b6012c8f9eebc66a9936d6e4d22e2f"
+        },
+        {
+          "path": "ppt/media/image14.jpeg",
+          "sha256": "cddb1fec02b4bb7f14e715822395e37dd9dbb7bfde6f9e233c0d243e644b904c"
+        },
+        {
+          "path": "ppt/media/image15.png",
+          "sha256": "01aa9d07987a4d599e8008d20a8b6ff96d6911e14f999948eae8d6c53ed37ab5"
+        },
+        {
+          "path": "ppt/media/image16.jpeg",
+          "sha256": "8a34be07218961f3ac8ad480f4bcc154144aa02fbc22d6cf24c5c8d321980102"
+        },
+        {
+          "path": "ppt/media/image19.png",
+          "sha256": "cca6b38e63e72942e37032630c51d86c4da7781360e20f30e8243cf363d598e8"
+        },
+        {
+          "path": "ppt/media/image2.png",
+          "sha256": "0100498a4cbd896f321ff57d2a5814f60ec1dab39b0a452ce4b8d7eef26ebdd0"
+        },
+        {
+          "path": "ppt/media/image3.png",
+          "sha256": "efb19e0087c4a3e0f42015307705b446bb0e5523eab688532647a05ca45405e3"
+        },
+        {
+          "path": "ppt/media/image4.png",
+          "sha256": "e5043822654870b5a0528c693d058c7c1504c2ca4a43c25858d2aa764328810c"
+        },
+        {
+          "path": "ppt/media/image68.jpeg",
+          "sha256": "bdee6e81059f1aab093c4105a5e85ca7b6c755dce4adc12ee50589c9d3384239"
+        },
+        {
+          "path": "ppt/media/image9.png",
+          "sha256": "872294a466d9783ba277df627f2f068b41d4240888b74c0b8d9636b5d1b45de7"
+        },
+        {
+          "path": "ppt/slideLayouts/slideLayout1.xml",
+          "sha256": "a674e7f21b28e1b8d431694d91ac4c414106d85c353eaa0c360976dd0b95d66b"
+        },
+        {
+          "path": "ppt/slides/slide1.xml",
+          "sha256": "3b9608daf9e6cf8c3cc4d6ee8c0331bb2b43d4fc67f6ea7fa2d03addd792c78c"
+        },
+        {
+          "path": "ppt/slides/slide26.xml",
+          "sha256": "2c931156aa8bac3964a8acd4d448156764aaf753f996de4119936f60b5b5fdf4"
+        },
+        {
+          "path": "ppt/slides/slide6.xml",
+          "sha256": "6dd36ac473774c09001e727cf012609074364de3061fab1fbe89492252e945f7"
+        },
+        {
+          "path": "ppt/slides/slide7.xml",
+          "sha256": "b13bf1da4bf12e26983adddf6a057743f88a4f1d887c859f513593265cd11b2f"
+        },
+        {
+          "path": "ppt/theme/theme1.xml",
+          "sha256": "67543be818a68924e04db4cf2427187594818974d2dab90c018a7365efd24e02"
+        }
+      ]
+    },
+    "blue": {
+      "source_file": "南京大学PPT模版【2024奋进版】-蓝.pptx",
+      "source_sha256": "98284d8b83b3420b2218c4aa1fd1c51841f7a2a48ff3286b9544bc2b44bcd4d6",
+      "primary": "515983",
+      "soft": "A6B1C6",
+      "assets": [
+        {
+          "file": "shared-assets/pptx/2024/blue/cover.jpg",
+          "sha256": "28a39e82f688362b9bb32e743e735d0d182027a37ece9ebff89d1f6157a0b259",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/blue/section.jpg",
+          "sha256": "9fffdfde6eadf54085dfea0d890baf2e6f675f9cad23d1a585125c804d9a2bc7",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/blue/body.png",
+          "sha256": "ec33f9da7f239ad05698c18311b7a455f6cf109010b4f9768f7a9f455ab101d0",
+          "size": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/blue/end.jpg",
+          "sha256": "e3cc2292a4ffbb2c296fd8556a80e5f3f54f16bccd94753682701b52c33e4492",
+          "size": [
+            1600,
+            900
+          ]
+        }
+      ],
+      "source_parts": [
+        {
+          "path": "ppt/media/image1.jpeg",
+          "sha256": "e4f7e95ee519ac129e680772e05ee966f41aa5396f25d927a7014bbd90512855"
+        },
+        {
+          "path": "ppt/media/image10.png",
+          "sha256": "a3ee309f8a4eae9d831c9ad0a711677e0b2e9b8756a8e930f7513650c850bca8"
+        },
+        {
+          "path": "ppt/media/image11.png",
+          "sha256": "e9af97217540edd264fc828d4d5c04bff4b6012c8f9eebc66a9936d6e4d22e2f"
+        },
+        {
+          "path": "ppt/media/image12.jpeg",
+          "sha256": "93603533867dc1856336cbc81ca83fc546641d977f737aa364f7881439114e51"
+        },
+        {
+          "path": "ppt/media/image15.jpeg",
+          "sha256": "60d75a91bc51a97adac0c58f1544c92ad9b51e973bcd4a3537d17b775968c91d"
+        },
+        {
+          "path": "ppt/media/image16.png",
+          "sha256": "01aa9d07987a4d599e8008d20a8b6ff96d6911e14f999948eae8d6c53ed37ab5"
+        },
+        {
+          "path": "ppt/media/image17.png",
+          "sha256": "cca6b38e63e72942e37032630c51d86c4da7781360e20f30e8243cf363d598e8"
+        },
+        {
+          "path": "ppt/media/image2.png",
+          "sha256": "0100498a4cbd896f321ff57d2a5814f60ec1dab39b0a452ce4b8d7eef26ebdd0"
+        },
+        {
+          "path": "ppt/media/image3.png",
+          "sha256": "6d8a244e9349fc6156697b8208bc12ff8fd689f0fcfdad567c7ba3c60a293b15"
+        },
+        {
+          "path": "ppt/media/image4.png",
+          "sha256": "d7a19d71d93397bc41301bcb0a74d4854d0151bdb47b1d10ca1d3263e4409bb0"
+        },
+        {
+          "path": "ppt/media/image9.png",
+          "sha256": "872294a466d9783ba277df627f2f068b41d4240888b74c0b8d9636b5d1b45de7"
+        },
+        {
+          "path": "ppt/slideLayouts/slideLayout1.xml",
+          "sha256": "2f8fe41246ea419ac5f5d9f6c7529a4b658e20c84a14e614e72f7a374c32d178"
+        },
+        {
+          "path": "ppt/slides/slide1.xml",
+          "sha256": "294de76484ba560a248a27f524e9d6d68e5aa85c5ed9f07cbc8241359d629418"
+        },
+        {
+          "path": "ppt/slides/slide26.xml",
+          "sha256": "825ac7b0ff2984b54212c91aadd0f274d5ae286a15cdd87bdfea72d00923900a"
+        },
+        {
+          "path": "ppt/slides/slide6.xml",
+          "sha256": "fdf789122651abf139c96b88921df4a9f70dcf175a9d39905392092432659241"
+        },
+        {
+          "path": "ppt/slides/slide7.xml",
+          "sha256": "2c2f012de1acbec46de0a01299195135ee7f7b86acb2b5b2fca5dd876b7fa0f3"
+        },
+        {
+          "path": "ppt/theme/theme1.xml",
+          "sha256": "67543be818a68924e04db4cf2427187594818974d2dab90c018a7365efd24e02"
+        }
+      ]
+    },
+    "yellow": {
+      "source_file": "南京大学PPT模版【2024奋进版】-黄.pptx",
+      "source_sha256": "c84633dfc030671d7bdee93d7097713d697d889749fd27e57f465e0cd5f9bbad",
+      "primary": "7E6F52",
+      "soft": "D4BB6E",
+      "assets": [
+        {
+          "file": "shared-assets/pptx/2024/yellow/cover.jpg",
+          "sha256": "1ced132740c7a7b10b27d1e44c8e18e049f395bb13e2e9a3f2068f18ddaf6820",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/yellow/section.jpg",
+          "sha256": "b691bd73737203f572870e3015b2ce48b8545feb6e56d7cb090c72e08e1fd1f8",
+          "size": [
+            1600,
+            900
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/yellow/body.png",
+          "sha256": "7ac9203632a92252d1c2349975b9b8c729901c97b810f3c87c47070e1c947f8e",
+          "size": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "file": "shared-assets/pptx/2024/yellow/end.jpg",
+          "sha256": "cd90b412aeb0b64ac124a1047be5c33ec827b61ff5e739083df2e1b32d1414ac",
+          "size": [
+            1600,
+            900
+          ]
+        }
+      ],
+      "source_parts": [
+        {
+          "path": "ppt/media/image1.jpeg",
+          "sha256": "5647f842f7c5f54dd091f371a1c42c95b3f794265d8833d04b6e59db6f7d995d"
+        },
+        {
+          "path": "ppt/media/image10.png",
+          "sha256": "a3ee309f8a4eae9d831c9ad0a711677e0b2e9b8756a8e930f7513650c850bca8"
+        },
+        {
+          "path": "ppt/media/image11.png",
+          "sha256": "e9af97217540edd264fc828d4d5c04bff4b6012c8f9eebc66a9936d6e4d22e2f"
+        },
+        {
+          "path": "ppt/media/image12.jpeg",
+          "sha256": "6ac19d7ca62edf41d2d2dd5f05a25e5eb6e5c2d4aa3e149af195f67aafd9290b"
+        },
+        {
+          "path": "ppt/media/image15.jpeg",
+          "sha256": "e07b8cccdc8775addc9adf49483a4ccf85786a48816a39f2b09b9f0d04179fe4"
+        },
+        {
+          "path": "ppt/media/image16.png",
+          "sha256": "01aa9d07987a4d599e8008d20a8b6ff96d6911e14f999948eae8d6c53ed37ab5"
+        },
+        {
+          "path": "ppt/media/image18.png",
+          "sha256": "cca6b38e63e72942e37032630c51d86c4da7781360e20f30e8243cf363d598e8"
+        },
+        {
+          "path": "ppt/media/image2.png",
+          "sha256": "0100498a4cbd896f321ff57d2a5814f60ec1dab39b0a452ce4b8d7eef26ebdd0"
+        },
+        {
+          "path": "ppt/media/image3.png",
+          "sha256": "81966a6be5165a8b6b8be734c07141904a77398a00fba64539495f1d4a8acbcc"
+        },
+        {
+          "path": "ppt/media/image4.png",
+          "sha256": "e956429947d47ff6e1ebaaf9a9a47963493a55f9bfea90549de47b540abfb31b"
+        },
+        {
+          "path": "ppt/media/image9.png",
+          "sha256": "872294a466d9783ba277df627f2f068b41d4240888b74c0b8d9636b5d1b45de7"
+        },
+        {
+          "path": "ppt/slideLayouts/slideLayout1.xml",
+          "sha256": "e894599c0d285055667df32408026c3132250c0c64ddea358168ca869feed66b"
+        },
+        {
+          "path": "ppt/slides/slide1.xml",
+          "sha256": "6cb073033693b6249b27bbdbe701f11825cd166b94502093f3ead07e53e6d997"
+        },
+        {
+          "path": "ppt/slides/slide26.xml",
+          "sha256": "8decd2fe4f701c794fc1768952c6be509da671a75689234748cbd5d7adb586c7"
+        },
+        {
+          "path": "ppt/slides/slide6.xml",
+          "sha256": "07c5a40788537b2c90feb4cd142b4cc9e80cd4118c58063771c64d8fc73ae445"
+        },
+        {
+          "path": "ppt/slides/slide7.xml",
+          "sha256": "b99bcbf93eb2cf961a416aa826769fc911c1fc2557b858483e7879bc201101ec"
+        },
+        {
+          "path": "ppt/theme/theme1.xml",
+          "sha256": "67543be818a68924e04db4cf2427187594818974d2dab90c018a7365efd24e02"
+        }
+      ]
+    }
+  }
+}

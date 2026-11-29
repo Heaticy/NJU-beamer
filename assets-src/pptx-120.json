@@ -1,0 +1,158 @@
+{
+  "description": "NJU 120 anniversary PPT artwork; source rights retained. Layouts rebuilt in TikZ; photographs remain raster images.",
+  "sources": [
+    {
+      "theme": "nju-120-zhu",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·朱.pptx",
+      "sha256": "5a7786e1fb2ceb31f4edec4d779c887751970b4f471cec2b68f13bd3e70dcd94"
+    },
+    {
+      "theme": "nju-120-zi",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·紫.pptx",
+      "sha256": "9c17fb34390ce3dba18ce8df5a6cd98d13cc0d8ecc818f7b5b6ac46d6c68e603"
+    },
+    {
+      "theme": "nju-120-tian",
+      "source": "南京大学120周年校庆专属ppt模板-海阔天高·天.pptx",
+      "sha256": "e9f4ff419571656957c0e5c3b291d678d4ed5a4f07146f2440464aea747b458b"
+    },
+    {
+      "theme": "nju-120-hai",
+      "source": "南京大学120周年校庆专属ppt模板-海阔天高·海 (1).pptx",
+      "sha256": "4672e63ce3fda19774cac8283910cfd4b32f542205a9d90761e37d75bce56454"
+    },
+    {
+      "theme": "nju-120-teng",
+      "source": "南京大学120周年校庆专属ppt模板-青藤脉脉·藤.pptx",
+      "sha256": "b61a347d489f710f7d9c91042c008d88500eeced6199bfd63445f1d53403661a"
+    },
+    {
+      "theme": "nju-120-qing",
+      "source": "南京大学120周年校庆专属ppt模板-青藤脉脉·青.pptx",
+      "sha256": "e35a344b4620a587e66d1ebf93e4f37be079be5c67477702d071ff21cf063050"
+    }
+  ],
+  "assets": [
+    {
+      "output": "shared-assets/pptx/120/anniversary-lockup.png",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·朱.pptx",
+      "member": "ppt/media/image4.png",
+      "source_image_sha256": "7eee3295b3a023089960ad9f9d73c3d6ee2b0aa81b00e2b3d4759b2b0d04d474",
+      "alpha_crop": [
+        154,
+        184,
+        620,
+        317
+      ],
+      "pixels": [
+        466,
+        133
+      ],
+      "sha256": "4e8d2970744f3e9f3d9964703f3589faea2cc530e9dc0883bf38471e6f901aa9"
+    },
+    {
+      "output": "shared-assets/pptx/120/ginkgo-single.png",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·朱.pptx",
+      "member": "ppt/media/image5.png",
+      "source_image_sha256": "7cc0a840b641c9385294271895d2f3e0d1b8b336532e6ac78b814de3af9c91a6",
+      "alpha_crop": [
+        62,
+        100,
+        601,
+        507
+      ],
+      "pixels": [
+        539,
+        407
+      ],
+      "sha256": "ac25e5671b71f87f1ac03178ef4ed4d6320bd5dcbcac2d9a8eb50791416da6b0"
+    },
+    {
+      "output": "shared-assets/pptx/120/ginkgo-pair.png",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·朱.pptx",
+      "member": "ppt/media/image6.png",
+      "source_image_sha256": "d8410e8ed1f1ea899365716e6ed9a894a1054a818a49bad6f8638c6de83f0d7e",
+      "alpha_crop": [
+        128,
+        82,
+        523,
+        513
+      ],
+      "pixels": [
+        395,
+        431
+      ],
+      "sha256": "850c3535bcf9a7aba4679c081f715526d9a847e3032cfc599a61c579669d9bc6"
+    },
+    {
+      "output": "shared-assets/pptx/120/campus-skyline.png",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·朱.pptx",
+      "member": "ppt/media/image7.png",
+      "source_image_sha256": "cf7b2dc833ca6af1b34d5a52ce99a3cff229785dd42e0bc5a4ea651e741a0023",
+      "alpha_crop": [
+        0,
+        93,
+        1891,
+        289
+      ],
+      "pixels": [
+        1891,
+        196
+      ],
+      "sha256": "6ad18859a2550827f34c72b626b60f0019526050c06a4c49483e4025415cfb2f"
+    },
+    {
+      "output": "shared-assets/pptx/120/anniversary-mark.png",
+      "source": "南京大学120周年校庆专属ppt模板-朱紫耀金·紫.pptx",
+      "member": "ppt/media/image9.png",
+      "source_image_sha256": "364407ae77576cce97cc60c2d40d0587bdb460e704d40f9a024f2093f459621b",
+      "alpha_crop": [
+        98,
+        116,
+        827,
+        417
+      ],
+      "pixels": [
+        729,
+        301
+      ],
+      "sha256": "04bcc1f5521a622d93cc55da0d5bb1c3b120a2665517981fc88c3091a39ef7b6"
+    },
+    {
+      "output": "shared-assets/pptx/120/campus-night.jpg",
+      "source": "南京大学120周年校庆专属ppt模板-海阔天高·天.pptx",
+      "member": "ppt/media/image2.png",
+      "source_image_sha256": "59f3865209bda11f63ce49d5972929ce62b45e71e4d7a4c5cd95cf86dd87eb13",
+      "alpha_crop": null,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "87da4ec1bda9663040bdcda263602d13aebf72124c3c9203f62e09d558897fdc"
+    },
+    {
+      "output": "shared-assets/pptx/120/campus-library.jpg",
+      "source": "南京大学120周年校庆专属ppt模板-青藤脉脉·藤.pptx",
+      "member": "ppt/media/image3.jpg",
+      "source_image_sha256": "1682756ef4876c42354e426e544402d8ca3610d5a08aeac8aec36a60b9b43eaa",
+      "alpha_crop": null,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "63d4571b3f9cdcb8c10ef4316c2c862ec321d2b9f8d805e37cb356784cb78773"
+    },
+    {
+      "output": "shared-assets/pptx/120/campus-autumn-band.jpg",
+      "source": "南京大学120周年校庆专属ppt模板-青藤脉脉·青.pptx",
+      "member": "ppt/media/image5.png",
+      "source_image_sha256": "afe4dec56439e7d03c473e5712aaf3a2d494f2501dc6c080a39ae30555f5c311",
+      "alpha_crop": null,
+      "pixels": [
+        1348,
+        182
+      ],
+      "sha256": "d4c05268636567c02605d7b387a629524db3331bafe9b89f9e6a84f683051ebb"
+    }
+  ]
+}

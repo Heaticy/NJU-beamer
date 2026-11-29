@@ -1,0 +1,114 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[UTF8,fontset=none]{ctex}
+\usepackage{booktabs}
+\usetheme{nju-2024-yellow}
+% Keep all report text editable; change only the theme above to switch styles.
+\title{南京大学学术报告}
+\subtitle{2024 奋进版·黄 · Beamer 模板}
+\NJUsetspeaker[汇报人]{张同学}{南京大学\quad 某某学院}
+\NJUsetupfootline{学术交流}{南京大学}{张同学}
+\date{2026年11月}
+
+\begin{document}
+\NJUtitleframe
+\begin{frame}{报告提纲}
+  \tableofcontents
+\end{frame}
+
+\section{研究背景}
+\begin{frame}{问题、目标与研究思路}
+  本模板沿用原 PPT 的视觉元素，并使用 Beamer 排版报告内容。
+  标题、正文、公式与图表均可直接编辑。
+  \begin{itemize}
+    \item \textbf{研究问题：}明确对象、范围与当前存在的不足。
+    \item \textbf{研究目标：}给出可以验证的指标和预期结果。
+    \item \textbf{技术路线：}说明方法选择与实验安排。
+  \end{itemize}
+  \begin{njuquote}{表达建议}
+    每页围绕一个核心结论展开，\alert{关键发现}使用主题色突出显示。
+  \end{njuquote}
+\end{frame}
+
+\begin{frame}{图文分栏}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.48\textwidth}
+      \begin{block}{研究设计}
+        从已有工作出发，明确输入、处理方法与输出。
+      \end{block}
+      \begin{enumerate}
+        \item 建立基线与评价标准
+        \item 对照实验与消融分析
+        \item 总结适用条件和局限
+      \end{enumerate}
+    \end{column}
+    \begin{column}{.45\textwidth}
+      \begin{Figure}[南京大学标识]
+        \includegraphics[width=.83\linewidth]{\NJUasset{nju-lockup.pdf}}
+      \end{Figure}
+      图像保留纵横比，可替换为实验装置、结果图或方法示意图。
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\section{方法与结果}
+\begin{frame}{公式与结果表格}
+  下面使用演示数据说明公式与表格排版，不代表实际研究结论。
+  \[
+    \hat{\theta}=\operatorname*{arg\,min}_{\theta}
+    \left[\frac{1}{n}\sum_{i=1}^{n}(y_i-f_\theta(x_i))^2
+    +\lambda\lVert\theta\rVert_2^2\right]
+  \]
+  \begin{Table}[对照实验（演示数据）]
+    \begin{tabular}{lrrr}
+      \toprule
+      方法 & 准确率 & 耗时（秒） & 样本量 \\
+      \midrule
+      基线方法 & 82\% & 12.4 & 200 \\
+      改进方法 & 89\% & 10.8 & 200 \\
+      \bottomrule
+    \end{tabular}
+  \end{Table}
+\end{frame}
+
+\begin{frame}{关键指标与实施进度}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.31\textwidth}
+      \NJUstat{200}{样本数量}{演示数据}
+    \end{column}
+    \begin{column}{.31\textwidth}
+      \NJUstat{89\%}{实验准确率}{演示数据}
+    \end{column}
+    \begin{column}{.31\textwidth}
+      \NJUstat{3}{研究阶段}{演示安排}
+    \end{column}
+  \end{columns}
+  \vspace{10pt}
+  \NJUsteps{问题分析,方法验证,结果复核}
+  \NJUmeter{0.75}{实验进度}{75\%}
+\end{frame}
+
+\begin{frame}[fragile]{代码与可复用接口}
+\begin{lstlisting}[language=TeX]
+\NJUtitleframe
+\NJUsetspeaker[汇报人]{姓名}{单位}
+\section{研究背景}
+\NJUsectionframe{章节标题}{副标题}
+\NJUendframe[谢谢！]{敬请批评指正}
+\end{lstlisting}
+  所有新增风格共用原项目的字体、提示框与组件接口。
+\end{frame}
+
+\NJUsectionframe{总结与展望}{手动章节页也可以添加副标题}
+\begin{frame}{结论与下一步}
+  \begin{block}{主要结论}
+    用两到三句话说明研究贡献，并对应最初提出的问题。
+  \end{block}
+  \begin{alertblock}{适用范围}
+    明确样本、假设和实验条件，避免将演示数据当成研究结论。
+  \end{alertblock}
+  \begin{exampleblock}{下一步工作}
+    扩展验证范围，补充对照实验，完善结果复核。
+  \end{exampleblock}
+\end{frame}
+\NJUendframe[谢谢！]{敬请批评指正}
+\end{document}
