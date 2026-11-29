@@ -41,7 +41,7 @@ for pdf in "$@"; do
   ' "$work/text.json" > "$work/text.tsv"
 
   awk '
-    /<page mediabox=/ {
+    /<page[^>]*mediabox=/ {
       page++
       line = $0
       sub(/^.*mediabox="/, "", line); sub(/".*$/, "", line)

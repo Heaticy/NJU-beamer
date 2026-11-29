@@ -1,0 +1,200 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeNJU120}[2026/11/29 v0.2.0 NJU anniversary PPT adaptations]
+
+% Thin entry themes select a variant; all typography/components remain in Base.
+\providecommand{\nju@annvariant}{zi}
+\DeclareOptionBeamer{nosectionpages}{\PassOptionsToPackage{nosectionpages}{beamerthemeNJUBase}}
+\ProcessOptionsBeamer
+\RequirePackage[nobackground,tutorial]{beamerthemeNJUBase}
+\newcommand{\nju@annasset}[1]{\NJUasset{pptx/120/#1}}
+\definecolor{NJUAnnGold}{HTML}{D9B469}
+\definecolor{NJUAnnRule}{HTML}{B88F4D}
+\definecolor{NJUAnnDeep}{HTML}{3E2146}
+\definecolor{NJUAnnLight}{HTML}{8C4BA0}
+\newif\ifnju@annphoto
+\newif\ifnju@annpaper
+\newif\ifnju@annskyline
+\nju@annskylinetrue
+\def\nju@annphoto{campus-night.jpg}
+\ifdefstring{\nju@annvariant}{zhu}{%
+  \definecolor{NJUAnnDeep}{HTML}{681615}\definecolor{NJUAnnLight}{HTML}{C00000}}{}
+\ifdefstring{\nju@annvariant}{hai}{%
+  \nju@annphototrue\nju@annskylinefalse
+  \definecolor{NJUAnnDeep}{HTML}{06275E}\definecolor{NJUAnnLight}{HTML}{1C3193}}{}
+\ifdefstring{\nju@annvariant}{tian}{%
+  \nju@annphototrue\nju@annskylinefalse
+  \definecolor{NJUAnnDeep}{HTML}{00487E}\definecolor{NJUAnnLight}{HTML}{0070C0}}{}
+\ifdefstring{\nju@annvariant}{teng}{%
+  \nju@annphototrue\nju@annskylinefalse\def\nju@annphoto{campus-library.jpg}%
+  \definecolor{NJUAnnDeep}{HTML}{2E4523}\definecolor{NJUAnnLight}{HTML}{5B823E}}{}
+\ifdefstring{\nju@annvariant}{qing}{%
+  \nju@annpapertrue\nju@annskylinefalse
+  \definecolor{NJUAnnDeep}{HTML}{3C592D}\definecolor{NJUAnnLight}{HTML}{4E753B}}{}
+\colorlet{NJUPrimary}{NJUAnnDeep}
+\colorlet{NJUAccent}{NJUAnnDeep}
+\colorlet{NJUSoft}{NJUAnnLight!10!white}
+\colorlet{NJURule}{NJUAnnRule}
+\colorlet{NJUCode}{NJUSoft}
+
+\mode<presentation>
+\setbeamercolor{frametitle}{fg=NJUAccent}
+\setbeamercolor{normal text}{fg=NJUText,bg=white}
+\setbeamerfont{title}{family=\sffamily,series=\bfseries,size=\fontsize{23}{30}\selectfont}
+\setbeamerfont{subtitle}{family=\sffamily,series=\mdseries,size=\fontsize{11}{15}\selectfont}
+\setbeamerfont{section title}{family=\sffamily,series=\bfseries,size=\fontsize{23}{30}\selectfont}
+\setbeamerfont{end title}{family=\sffamily,series=\bfseries,size=\fontsize{29}{36}\selectfont}
+
+% All images stay inside the media box; no off-page cropping at PDF runtime.
+% The base field carries artwork only; \nju@annfield adds the darker title band
+% used by the cover and end pages.
+\newcommand{\nju@annbase}{%
+  \ifnju@annpaper
+    \fill[white] (current page.south west) rectangle (current page.north east);
+    \fill[NJUAnnLight] (current page.south west)
+      rectangle ([yshift=.30\paperheight]current page.south east);
+    \node[anchor=south,inner sep=0pt] at ([yshift=.025\paperheight]current page.south)
+      {\includegraphics[width=\paperwidth]{\nju@annasset{campus-autumn-band.jpg}}};
+    \draw[NJUAnnRule,line width=1.2pt] ([yshift=.30\paperheight]current page.south west)
+      -- ([yshift=.30\paperheight]current page.south east);
+    \node[opacity=.18,anchor=south west,inner sep=0pt] at ([yshift=.31\paperheight]current page.south west)
+      {\includegraphics[width=.10\paperwidth]{\nju@annasset{ginkgo-pair.png}}};
+  \else
+    \shade[top color=NJUAnnLight,bottom color=NJUAnnDeep]
+      (current page.south west) rectangle (current page.north east);
+    \ifnju@annphoto
+      \node[inner sep=0pt,opacity=.30] at (current page.center)
+        {\includegraphics[width=\paperwidth,height=\paperheight]{\nju@annasset{\nju@annphoto}}};
+    \fi
+    \node[anchor=north east,inner sep=0pt,opacity=.55] at (current page.north east)
+      {\includegraphics[width=.20\paperwidth]{\nju@annasset{ginkgo-single.png}}};
+    \node[anchor=south west,inner sep=0pt,opacity=.45] at ([yshift=.09\paperheight]current page.south west)
+      {\includegraphics[width=.15\paperwidth]{\nju@annasset{ginkgo-pair.png}}};
+    \ifnju@annskyline
+      \node[anchor=south,inner sep=0pt] at (current page.south)
+        {\includegraphics[width=\paperwidth]{\nju@annasset{campus-skyline.png}}};
+    \fi
+  \fi}
+\newcommand{\nju@annfield}{%
+  \nju@annbase
+  \ifnju@annphoto
+    \fill[NJUAnnDeep,opacity=.72] ([yshift=-.23\paperheight]current page.north west)
+      rectangle ([yshift=.23\paperheight]current page.south east);
+  \fi}
+
+% White body pages rebuild the source border in vector form: a pale ginkgo at
+% each corner and the campus skyline above a white, legible footer band. Text
+% stays native Beamer text, so the page is searchable and editable.
+\setbeamertemplate{background}{%
+  \begin{tikzpicture}
+    \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+    \fill[white] (0,0) rectangle (\paperwidth,\paperheight);
+    \node[opacity=.13,anchor=north east,inner sep=0pt] at (\paperwidth,\paperheight)
+      {\includegraphics[width=.17\paperwidth]{\nju@annasset{ginkgo-single.png}}};
+    \node[opacity=.11,anchor=south west,inner sep=0pt] at (0,.62cm)
+      {\includegraphics[width=.115\paperwidth]{\nju@annasset{ginkgo-pair.png}}};
+    \node[anchor=south,inner sep=0pt] at (0.5\paperwidth,.62cm)
+      {\includegraphics[width=\paperwidth]{\nju@annasset{campus-skyline.png}}};
+    \draw[NJURule,line width=.5pt] (0,.62cm) -- (\paperwidth,.62cm);
+  \end{tikzpicture}}
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=1.02cm,dp=.22cm]{frametitle}\end{beamercolorbox}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west,inner sep=0pt] at ([xshift=.34cm,yshift=-.30cm]current page.north west)
+      {\includegraphics[width=1.75cm]{\nju@annasset{anniversary-lockup.png}}};
+    \node[anchor=west,align=left,text width=.70\paperwidth,inner sep=0pt,
+      text=NJUAccent,font=\usebeamerfont{frametitle}]
+      at ([xshift=2.55cm,yshift=-.62cm]current page.north west) {\insertframetitle};
+    \draw[NJURule,line width=.5pt] ([xshift=.72cm,yshift=-1.15cm]current page.north west)
+      -- ([xshift=-.72cm,yshift=-1.15cm]current page.north east);
+  \end{tikzpicture}}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=.62cm,dp=.0cm]{footline}\end{beamercolorbox}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[white] (current page.south west) rectangle ([yshift=.62cm]current page.south east);
+    \draw[NJURule,line width=.5pt] (current page.south west) ++(0,.62cm)
+      -- ([yshift=.62cm]current page.south east);
+    \node[anchor=base west,inner sep=0pt,text=NJUAccent,font=\sffamily\fontsize{5.5}{7}\selectfont]
+      at ([xshift=.72cm,yshift=.22cm]current page.south west) {\nju@footleft};
+    \node[anchor=base,inner sep=0pt,text=NJUAccent,font=\sffamily\fontsize{5.5}{7}\selectfont]
+      at ([yshift=.22cm]current page.south) {\nju@footmid};
+    \node[anchor=base east,inner sep=0pt,text=NJUAccent,font=\sffamily\fontsize{5.5}{7}\selectfont]
+      at ([xshift=-.72cm,yshift=.22cm]current page.south east)
+      {\nju@footright\quad\insertframenumber\,/\,\inserttotalframenumber};
+  \end{tikzpicture}}
+
+\newcommand{\nju@annheading}{%
+  \node[anchor=north west,inner sep=0pt] at ([xshift=.65cm,yshift=-.40cm]current page.north west)
+    {\includegraphics[width=2.7cm]{\nju@annasset{anniversary-lockup.png}}};}
+\setbeamertemplate{title page}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \nju@annfield\nju@annheading
+    \ifnju@annpaper
+      \def\nju@anntext{NJUAnnDeep}\def\nju@anntop{.18}\def\nju@annmeta{.42}%
+    \else
+      \def\nju@anntext{NJUAnnGold}\def\nju@anntop{.33}\def\nju@annmeta{.25}%
+    \fi
+    \node[anchor=north,align=center,text width=.82\paperwidth,inner sep=0pt,text=\nju@anntext]
+      at ([yshift=-\nju@anntop\paperheight]current page.north)
+      {{\usebeamerfont{title}\nju@displaywrap\inserttitle\par}\vspace{9pt}%
+       {\usebeamerfont{subtitle}\nju@displaywrap\insertsubtitle\par}};
+    \node[anchor=south,align=center,text width=.76\paperwidth,inner sep=0pt,text=\nju@anntext,
+      font=\sffamily\fontsize{8}{11}\selectfont]
+      at ([yshift=\nju@annmeta\paperheight]current page.south)
+      {\nju@speakerlabel\enspace\nju@speakername\quad\nju@speakerdetail\par\insertdate};
+  \end{tikzpicture}}
+
+\newcommand{\nju@annsection}[3]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \ifnju@annphoto
+      % Photo variants keep the source's full-bleed chapter spread.
+      \nju@annbase
+      \fill[NJUAnnDeep,opacity=.58] (current page.south west) rectangle (current page.north east);
+      \node[anchor=base west,inner sep=0pt,text=NJUAnnGold,
+        font=\sffamily\bfseries\fontsize{40}{46}\selectfont]
+        at ([xshift=.13\paperwidth,yshift=-.18cm]current page.west) {#1};
+      \draw[NJUAnnGold,line width=.5pt] ([xshift=.27\paperwidth,yshift=1.15cm]current page.west)
+        -- ([xshift=.27\paperwidth,yshift=-1.15cm]current page.west);
+      \node[anchor=base west,align=left,text width=.55\paperwidth,inner sep=0pt,text=white]
+        at ([xshift=.31\paperwidth,yshift=-.18cm]current page.west)
+        {{\usebeamerfont{section title}\nju@displaywrap #2\par}\vspace{7pt}%
+         {\usebeamerfont{section subtitle}\color{NJUAnnGold}#3\par}};
+    \else
+      \fill[white] (current page.south west) rectangle (current page.north east);
+      \node[anchor=north east,inner sep=0pt,opacity=.24] at (current page.north east)
+        {\includegraphics[width=.22\paperwidth]{\nju@annasset{ginkgo-single.png}}};
+      \node[anchor=south west,inner sep=0pt,opacity=.24] at (current page.south west)
+        {\includegraphics[width=.17\paperwidth]{\nju@annasset{ginkgo-pair.png}}};
+      \fill[NJUAnnDeep] ([yshift=-.25\paperheight]current page.north west)
+        rectangle ([yshift=.25\paperheight]current page.south east);
+      \draw[NJUAnnRule,line width=1pt] ([yshift=-.25\paperheight]current page.north west)
+        -- ([yshift=-.25\paperheight]current page.north east);
+      \draw[NJUAnnRule,line width=1pt] ([yshift=.25\paperheight]current page.south west)
+        -- ([yshift=.25\paperheight]current page.south east);
+      \node[inner sep=0pt] at ([xshift=.17\paperwidth]current page.west)
+        {\includegraphics[width=.22\paperwidth]{\nju@annasset{anniversary-mark.png}}};
+      \draw[NJUAnnGold,line width=.5pt] ([xshift=.33\paperwidth,yshift=1cm]current page.west)
+        -- ([xshift=.33\paperwidth,yshift=-1cm]current page.west);
+      \node[anchor=base west,inner sep=0pt,text=NJUAnnGold,font=\sffamily\bfseries\fontsize{36}{42}\selectfont]
+        at ([xshift=.37\paperwidth,yshift=-.18cm]current page.west) {#1};
+      \node[anchor=base west,align=left,text width=.43\paperwidth,inner sep=0pt,text=white]
+        at ([xshift=.51\paperwidth,yshift=-.18cm]current page.west)
+        {{\usebeamerfont{section title}\nju@displaywrap #2\par}\vspace{7pt}%
+         {\usebeamerfont{section subtitle}\color{NJUAnnGold}#3\par}};
+    \fi
+  \end{tikzpicture}}
+\setbeamertemplate{section page}{\nju@annsection{\ifnum\c@section<10 0\fi\thesection}{\insertsection}{}}
+\renewcommand{\NJUsectionframe}[2]{%
+  \begin{frame}[plain,noframenumbering]\nju@annsection{}{#1}{#2}\end{frame}}
+\renewcommand{\NJUendframe}[2][谢谢！]{%
+  \begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+      \nju@annfield\nju@annheading
+      \ifnju@annpaper\def\nju@anntext{NJUAnnDeep}\else\def\nju@anntext{NJUAnnGold}\fi
+      \node[align=center,text width=.80\paperwidth,inner sep=0pt,text=\nju@anntext]
+        at ([yshift=.55cm]current page.center)
+        {{\usebeamerfont{end title}\nju@displaywrap #1\par}\vspace{12pt}%
+         {\usebeamerfont{end subtitle}#2\par}};
+    \end{tikzpicture}
+  \end{frame}}
+\mode<all>

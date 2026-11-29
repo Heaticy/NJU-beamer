@@ -1,0 +1,91 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{beamerthemeNJU2024}[2026/11/29 v0.2.0 NJU 2024 Fenjin shared theme]
+% All semantic components and public setters remain supplied by NJUBase.
+\RequirePackage[nobackground,tutorial,sectionpages]{beamerthemeNJUBase}
+\providecommand{\nju@fenjinvariant}{red}
+\providecommand{\nju@fenjinprimary}{901F2A}
+\providecommand{\nju@fenjinsoft}{D9C0B4}
+\definecolor{NJUPrimary}{HTML}{\nju@fenjinprimary}
+\definecolor{NJUAccent}{HTML}{\nju@fenjinprimary}
+\definecolor{NJUSoft}{HTML}{\nju@fenjinsoft}
+\colorlet{NJURule}{NJUPrimary!55!white}
+\setbeamercolor{normal text}{fg=NJUText,bg=white}
+\setbeamercolor{frametitle}{fg=white,bg=}
+\setbeamerfont{title}{family=\sffamily,series=\bfseries,size=\fontsize{25}{31}\selectfont}
+\setbeamerfont{subtitle}{family=\sffamily,series=\mdseries,size=\fontsize{11}{15}\selectfont}
+\setbeamerfont{section title}{family=\sffamily,series=\bfseries,size=\fontsize{20}{25}\selectfont}
+\setbeamerfont{end title}{family=\sffamily,series=\bfseries,size=\fontsize{31}{38}\selectfont}
+\setbeamersize{text margin left=.72cm,text margin right=.72cm}
+% Assets contain decoration only, extracted reproducibly from slides 1/6/7/26.
+\newcommand{\nju@fenjinasset}[1]{\NJUasset{pptx/2024/\nju@fenjinvariant/#1}}
+\newcommand{\nju@fenjinfield}[1]{%
+  \node[anchor=center,inner sep=0pt] at (current page.center)
+    {\includegraphics[width=\paperwidth,height=\paperheight]{\nju@fenjinasset{#1}}};}
+\newcommand{\nju@fenjinnumber}{\ifnum\c@section<10 0\fi\number\c@section}
+\setbeamertemplate{background}{\includegraphics[width=\paperwidth,height=\paperheight]{\nju@fenjinasset{body.png}}}
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip
+  \begin{beamercolorbox}[wd=\paperwidth,ht=.95cm,dp=.35cm]{frametitle}\end{beamercolorbox}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \ifnum\c@section>0
+      \node[anchor=center,inner sep=0pt,text=white,font=\sffamily\bfseries\fontsize{19}{22}\selectfont]
+        at ([xshift=.053\paperwidth,yshift=-.067\paperheight]current page.north west) {\nju@fenjinnumber};
+    \fi
+    \node[anchor=west,inner sep=0pt,text=white,text width=.65\paperwidth,font=\usebeamerfont{frametitle}]
+      at ([xshift=.132\paperwidth,yshift=-.081\paperheight]current page.north west) {\insertframetitle};
+  \end{tikzpicture}}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=.28cm,dp=.14cm]{footline}
+    \hspace*{.72cm}{\color{NJUMuted}\fontsize{5.5}{7}\selectfont
+      \nju@footleft\hfill\nju@footmid\hfill\nju@footright\quad
+      \insertframenumber/\inserttotalframenumber}\hspace*{.72cm}
+  \end{beamercolorbox}}
+\setbeamertemplate{title page}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \nju@fenjinfield{cover.jpg}
+    \node[anchor=center,inner sep=0pt,text=white,text width=.84\paperwidth,align=center]
+      at ([yshift=.12\paperheight]current page.center)
+      {{\usebeamerfont{title}\nju@displaywrap\inserttitle\par}\vspace{9pt}%
+       {\usebeamerfont{subtitle}\nju@displaywrap\insertsubtitle\par}};
+    % A light scrim keeps the speaker block legible on bright campus photos.
+    \node[anchor=center,inner sep=7pt,text=white,align=center,
+      fill=black,fill opacity=.26,text opacity=1,rounded corners=2pt,
+      font=\sffamily\fontsize{8.5}{12}\selectfont]
+      at ([yshift=.18\paperheight]current page.south)
+      {\nju@speakerlabel\enspace\nju@speakername\\[2pt]\nju@speakerdetail\\\insertdate};
+  \end{tikzpicture}}
+\newcommand{\nju@fenjinsection}[3]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \nju@fenjinfield{section.jpg}
+    \ifx\relax#1\relax\else
+      \node[anchor=center,inner sep=0pt,text=white,font=\sffamily\fontsize{46}{50}\selectfont]
+        at ([xshift=.084\paperwidth,yshift=-.50\paperheight]current page.north west) {#1};
+    \fi
+    \node[anchor=west,inner sep=0pt,text=white,text width=.405\paperwidth,align=left]
+      at ([xshift=.162\paperwidth,yshift=-.49\paperheight]current page.north west)
+      {{\usebeamerfont{section title}\nju@displaywrap #2\par}\vspace{5pt}%
+       {\usebeamerfont{section subtitle}#3\par}};
+  \end{tikzpicture}}
+\setbeamertemplate{section page}{\nju@fenjinsection{\nju@fenjinnumber}{\insertsection}{}}
+\renewcommand{\NJUsectionframe}[2]{%
+  \begin{frame}[plain,noframenumbering]\nju@fenjinsection{}{#1}{#2}\end{frame}}
+\renewcommand{\NJUendframe}[2][Thank You]{%
+  \begin{frame}[plain,noframenumbering]
+    \begin{tikzpicture}[remember picture,overlay]
+      \nju@fenjinfield{end.jpg}
+      \node[anchor=west,inner sep=0pt,text=white,text width=.84\paperwidth,align=left,font=\usebeamerfont{end title}]
+        at ([xshift=.046\paperwidth,yshift=-.54\paperheight]current page.north west) {\nju@displaywrap #1};
+      \draw[white,opacity=.5,line width=.5pt]
+        ([xshift=.046\paperwidth,yshift=-.71\paperheight]current page.north west) --
+        ([xshift=.343\paperwidth,yshift=-.71\paperheight]current page.north west);
+      \node[anchor=north west,inner sep=0pt,text=white,text width=.72\paperwidth,align=left,font=\usebeamerfont{end subtitle}]
+        at ([xshift=.046\paperwidth,yshift=-.76\paperheight]current page.north west) {#2\par\insertdate};
+      \node[anchor=south west,inner sep=0pt,text=white,font=\sffamily\fontsize{5.5}{7}\selectfont]
+        at ([xshift=.046\paperwidth,yshift=.025\paperheight]current page.south west) {\nju@footleft};
+      \node[anchor=south,inner sep=0pt,text=white,font=\sffamily\fontsize{5.5}{7}\selectfont]
+        at ([yshift=.025\paperheight]current page.south) {\nju@footmid};
+      \node[anchor=south east,inner sep=0pt,text=white,font=\sffamily\fontsize{5.5}{7}\selectfont]
+        at ([xshift=-.046\paperwidth,yshift=.025\paperheight]current page.south east) {\nju@footright};
+    \end{tikzpicture}
+  \end{frame}}
+\mode<all>
